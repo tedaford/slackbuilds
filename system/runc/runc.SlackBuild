@@ -71,7 +71,7 @@ find -L . \
 
 # Make sure google-go-lang is used, not gcc-go's /usr/bin/go (go1.18),
 # which cannot parse runc's go.mod. Needed when building as root from a
-# login shell that never sourced /etc/profile.d (e.g. su, sudo, sbotools).
+# non-login shell that never sourced /etc/profile.d (e.g. su, sudo, sbotools).
 if [ -r /etc/profile.d/go.sh ]; then
   . /etc/profile.d/go.sh
 fi
